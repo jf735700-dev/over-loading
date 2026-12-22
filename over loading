@@ -1,0 +1,21 @@
+class cal:
+    def add(self,a=None,b=None,c=None):
+        if a!=None and b!=None and c!=None:
+            print(a+b+c)
+        elif a!=None and b!=None:
+                print(a+b)
+        elif a!=None:
+                    print(a)
+ob=cal()
+ob.add(90,4)
+class bala:
+    def dayroutine(self,school=None,college=None,work=None):
+        if school!=None and college!=None and work!=None:
+            print(school,college,work)
+        elif school!=None and college!=None:
+            print(school,college)
+        elif school!=None:
+            print(school)
+ob=bala()
+ob.dayroutine("csihighersecondary","periyar university","python developer")
+              
